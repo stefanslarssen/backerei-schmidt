@@ -197,16 +197,6 @@
             height: 100%;
             object-fit: cover;
         }
-        /* Placeholder for hero image */
-        .hero-placeholder {
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, var(--brot) 0%, var(--gold) 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 120px;
-        }
 
         @media (max-width: 900px) {
             .hero { grid-template-columns: 1fr; }
@@ -287,15 +277,6 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
-        }
-        .about-placeholder {
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, var(--gold) 0%, var(--brot) 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 100px;
         }
         .about-content {
             display: flex;
@@ -431,23 +412,13 @@
             border-radius: 8px;
             cursor: pointer;
         }
-        .specialty-placeholder {
+        .specialty-img {
             width: 100%;
             aspect-ratio: 4/3;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 64px;
+            object-fit: cover;
             transition: transform 0.5s;
         }
-        .specialty:nth-child(1) .specialty-placeholder { background: linear-gradient(135deg, #D4A853 0%, #C77B4A 100%); }
-        .specialty:nth-child(2) .specialty-placeholder { background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%); }
-        .specialty:nth-child(3) .specialty-placeholder { background: linear-gradient(135deg, #CD853F 0%, #DEB887 100%); }
-        .specialty:nth-child(4) .specialty-placeholder { background: linear-gradient(135deg, #F5DEB3 0%, #D4A853 100%); }
-        .specialty:nth-child(5) .specialty-placeholder { background: linear-gradient(135deg, #A0522D 0%, #CD853F 100%); }
-        .specialty:nth-child(6) .specialty-placeholder { background: linear-gradient(135deg, #DEB887 0%, #C77B4A 100%); }
-
-        .specialty:hover .specialty-placeholder { transform: scale(1.05); }
+        .specialty:hover .specialty-img { transform: scale(1.05); }
         .specialty-overlay {
             position: absolute;
             bottom: 0;
@@ -776,7 +747,7 @@
             <a href="#produkte" class="hero-btn fade-in">Unsere Produkte entdecken →</a>
         </div>
         <div class="hero-image fade-in-right">
-            <div class="hero-placeholder">🥖</div>
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&q=80" alt="Frisches Brot aus dem Ofen">
         </div>
     </section>
 
@@ -801,7 +772,7 @@
     <!-- ÜBER UNS -->
     <section class="about" id="uber-uns">
         <div class="about-image fade-in-left">
-            <div class="about-placeholder">👨‍🍳</div>
+            <img src="https://images.unsplash.com/photo-1517433367423-c7e5b0f35086?w=1000&q=80" alt="Bäcker bei der Arbeit">
         </div>
         <div class="about-content">
             <p class="section-label fade-in">ÜBER UNS</p>
@@ -870,42 +841,42 @@
         <h2 class="section-title fade-in">Unsere Bestseller</h2>
         <div class="specialties-grid">
             <div class="specialty fade-in">
-                <div class="specialty-placeholder">🍰</div>
+                <img class="specialty-img" src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=600&q=80" alt="Schwarzwälder Kirschtorte">
                 <div class="specialty-overlay">
                     <p class="specialty-cat">TORTEN</p>
                     <p class="specialty-name">Schwarzwälder Kirschtorte</p>
                 </div>
             </div>
             <div class="specialty fade-in">
-                <div class="specialty-placeholder">🥨</div>
+                <img class="specialty-img" src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?w=600&q=80" alt="Handgemachte Brezeln">
                 <div class="specialty-overlay">
                     <p class="specialty-cat">LAUGENGEBÄCK</p>
                     <p class="specialty-name">Handgemachte Brezeln</p>
                 </div>
             </div>
             <div class="specialty fade-in">
-                <div class="specialty-placeholder">🍞</div>
+                <img class="specialty-img" src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=600&q=80" alt="Bauernbrot mit Sauerteig">
                 <div class="specialty-overlay">
                     <p class="specialty-cat">BROTE</p>
                     <p class="specialty-name">Bauernbrot mit Sauerteig</p>
                 </div>
             </div>
             <div class="specialty fade-in">
-                <div class="specialty-placeholder">🥐</div>
+                <img class="specialty-img" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80" alt="Butter-Croissant">
                 <div class="specialty-overlay">
                     <p class="specialty-cat">FRÜHSTÜCK</p>
                     <p class="specialty-name">Butter-Croissant</p>
                 </div>
             </div>
             <div class="specialty fade-in">
-                <div class="specialty-placeholder">🧁</div>
+                <img class="specialty-img" src="https://images.unsplash.com/photo-1587668178277-295251f900ce?w=600&q=80" alt="Berliner mit Marmelade">
                 <div class="specialty-overlay">
                     <p class="specialty-cat">GEBÄCK</p>
                     <p class="specialty-name">Berliner mit Marmelade</p>
                 </div>
             </div>
             <div class="specialty fade-in">
-                <div class="specialty-placeholder">🥧</div>
+                <img class="specialty-img" src="https://images.unsplash.com/photo-1568571780765-9276ac8b75a2?w=600&q=80" alt="Apfelkuchen">
                 <div class="specialty-overlay">
                     <p class="specialty-cat">KUCHEN</p>
                     <p class="specialty-name">Apfelkuchen nach Omas Rezept</p>
